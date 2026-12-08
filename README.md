@@ -14,7 +14,7 @@ A responsive HTML, CSS and JavaScript prototype for cycle tracking and general I
 4. Run the application using a local development environment.
 5. If using XAMPP, place the project folder inside htdocs.
 6. Start Apache from the XAMPP Control Panel.
-7. Open http://localhost/nisacycle/ in your browser.
+7. Open http://localhost/nisacycle_complete/ in your browser.
 
 ## Included features
 - Create a local demo account and log in with email/password.
