@@ -7,6 +7,15 @@ A responsive HTML, CSS and JavaScript prototype for cycle tracking and general I
 2. Open the folder in VS Code.
 3. Run `index.html` with Live Server, or open it in a modern browser.
 
+## How to Run the Application
+1. Download or clone this repository.
+2. Extract the project folder if downloaded as a ZIP.
+3. Open the project folder.
+4. Run the application using a local development environment.
+5. If using XAMPP, place the project folder inside htdocs.
+6. Start Apache from the XAMPP Control Panel.
+7. Open http://localhost/nisacycle/ in your browser.
+
 ## Included features
 - Create a local demo account and log in with email/password.
 - BM / BI language selector; main interface and educational quiz are bilingual.
@@ -30,3 +39,15 @@ A responsive HTML, CSS and JavaScript prototype for cycle tracking and general I
 - No Android APK or push-notification service is included.
 
 Use fictional test data only during evaluation.
+
+## AI Tools Acknowledgement
+
+AI tools were used to assist with selected development tasks, including code improvement, debugging and documentation. All generated suggestions were reviewed and adapted during project development.
+
+## Team Project
+- NUR SYASYA AINA BINTI ROSMAN (105743)
+- FARAH ALEEZA NUR SYAHIEDA BINTI HOSSEIN (104121)
+- NUR IRA ASHMIEZA BT ZULKIPLI (105644)
+- FELYNCIA SENAI SURANG (104180)
+- MUHAMAD ALIF MUHAIMIN BIN MUHAMAD TARMIZI (105122)
+
