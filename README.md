@@ -1,4 +1,4 @@
-# NisaCycle — Complete BM/BI Demo
+# NisaCycle 
 
 A responsive HTML, CSS and JavaScript prototype for cycle tracking and general Islamic worship education.
 
