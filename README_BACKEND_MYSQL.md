@@ -5,7 +5,7 @@ This package preserves the V2 frontend files. The PHP backend scaffold and SQL s
 ## 1. Install locally with XAMPP
 1. Install and open XAMPP.
 2. Start **Apache** and **MySQL**.
-3. Extract this ZIP. Copy the contents of its `nisacycle_mysql` folder (including `index.html`, `css`, `js`, `assets`, `backend` and `database`) into `C:\xampp\htdocs\nisacycle\`.
+3. Extract this ZIP. Copy the contents of its `nisacycle_complete` folder (including `index.html`, `css`, `js`, `assets`, `backend` and `database`) into `C:\xampp\htdocs\nisacycle\`.
 5. Open `http://localhost/phpmyadmin`.
 5. Choose **Import**, select `C:\xampp\htdocs\nisacycle\database\nisacycle.sql`, and run it. This creates `nisacycle_db` and the initial tables.
 6. Open `C:\xampp\htdocs\nisacycle\backend\config\database.php`. The defaults are for a standard local XAMPP setup: host `localhost`, database `nisacycle_db`, user `root`, blank password. Change them if your MySQL root account has a password.
